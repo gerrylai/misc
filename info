@@ -1,6 +1,10 @@
 有意义的项目：
--GitMCP
--PandasAI：PandasAI 的核心解决思路：将自然语言需求直接转化为可执行的 Pandas 代码并自动执行，返回分析结果 / 可视化图表，相当于给 Pandas 加了 “自然语言交互层”。
--FoundationAgents:解决传统 AI Agent 自主性弱、模块化差、协作难、安全可控性不足的问题，为构建可扩展、安全、可协作的通用智能体提供标准化底座与生态
--Fogsight.ai: 核心解决抽象概念可视化难、专业动画制作门槛高、内容迭代慢三大核心问题，让非专业用户（如教师、科普创作者）能快速生成高质量叙事动画，无需掌握复杂剪辑与设计技能。
--Banana Slides：https://ppt.nanobanana-free.top/，用于生成PPT
+- GitMCP
+- PandasAI：PandasAI 的核心解决思路：将自然语言需求直接转化为可执行的 Pandas 代码并自动执行，返回分析结果 / 可视化图表，相当于给 Pandas 加了 “自然语言交互层”。
+- FoundationAgents:解决传统 AI Agent 自主性弱、模块化差、协作难、安全可控性不足的问题，为构建可扩展、安全、可协作的通用智能体提供标准化底座与生态
+- Fogsight.ai: 核心解决抽象概念可视化难、专业动画制作门槛高、内容迭代慢三大核心问题，让非专业用户（如教师、科普创作者）能快速生成高质量叙事动画，无需掌握复杂剪辑与设计技能。
+- MetaGPT：元编程驱动的多智能体协作框架，模拟软件团队 SOP 流程，分解复杂软件工程任务。
+- Univer爬虫工具：
+- Qoder：阿里推出的 Agentic Coding 平台，支持仓库级代码理解与任务化开发
+- Banana-slides：基于 nano banana pro 模型的 AI 演示文稿生成工具，支持自然语言驱动创作与局部重绘。
+- Chef by convex:AI 驱动的全栈 Web 应用生成器，主打 “懂后端” 的一键开发
